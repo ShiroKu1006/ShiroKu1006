@@ -3,7 +3,7 @@
 ![image](https://i.imgur.com/2gn5EI8.jpg)
 
 <h2 align="left">About me</h3>
-<p align="left">嗨，我是Shiroku，目前(2026/09)就讀於國立高雄大學資工系研究所，這裡放一些自己開發的一些專案或學校小組的專題，</h3>
+<p align="left">嗨，我是Shiroku，目前(2026/12)就讀於國立高雄大學資工系研究所，這裡放一些自己開發的一些專案或學校小組的專題，</h3>
 
 
 ###
