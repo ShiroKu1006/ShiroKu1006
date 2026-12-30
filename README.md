@@ -1,6 +1,6 @@
 <h1 align="center">歡迎來到ShiroKu的GitHub</h1>
 
-![image](https://i.imgur.com/2gn5EI8.jpg)
+![image](https://pbs.twimg.com/media/Haa0o73aQAAizEO?format=jpg&name=4096x4096)
 
 <h2 align="left">About me</h3>
 <p align="left">嗨，我是Shiroku，目前(2026/12)就讀於國立高雄大學資工系研究所，這裡放一些自己開發的一些專案或學校小組的專題，</h3>
@@ -34,7 +34,7 @@
         <li><a href="https://hackmd.io/L64LmTC0TO245Bnq5z4brQ">Python入門教學</a>
         <li><a href="https://github.com/ShiroKu1006/someTools">一些下載工具</a>
         <li><a href="https://github.com/ShiroKu1006/BeautyTasks-zhTW">Obsidian BeautyTasks plugin 繁體中文化</a>
-        <li><a href="https://github.com/ShiroKu1006/FasterWhisperLocal">影音轉文字</a>
+        <li><a href="https://github.com/ShiroKu1006/FasterWhisperLocal">FasterWhisperLocal 影音轉文字</a>
     </ul>
 <h3 align="left">Team</h3>
     <ul>
